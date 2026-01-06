@@ -1,0 +1,26 @@
+.orderItemsList {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header {
+    /*border: 1px solid #ccc;*/
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 10px;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+}

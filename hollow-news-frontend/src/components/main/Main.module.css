@@ -1,0 +1,38 @@
+.main {
+    max-width: 80vw;
+    height: auto;
+    overflow: visible;
+    background: rgba(250, 250, 250, 0.9);
+
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+
+    border-radius: 10px;
+    font-size: 20px;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+
+.credits {
+    /*padding: 10px;*/
+    font-weight: bold;
+    /*justify-self: center;*/
+    /*margin: auto;*/
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.pageTitle {
+    text-align: center;
+    /*padding: 5px;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*height: 55px;*/
+}

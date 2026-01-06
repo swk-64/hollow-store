@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix hollow-news-frontend\" \"npm run dev --prefix hollow-news-backend\"",
+    "build": "npm run build --prefix hollow-news-frontend",
+    "start": "npm run build --prefix hollow-news-frontend && npm run start --prefix hollow-news-backend"
+  }
+}

@@ -1,0 +1,78 @@
+.container {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    /*width: 200px;*/
+    height: 35vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.image {
+}
+
+.buyRow {
+    border: 1px solid #ccc;
+    height: 15%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 0.5vw;
+    background-color: white;
+}
+
+.addToCartButton {
+    padding: 6px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 0;
+}
+
+.removeFromCartButton {
+    padding: 6px 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 0;
+}
+
+.price {
+    align-self: center;
+}
+
+.itemPath {
+    /*text-align: left;*/
+    padding: 5px;
+    color: orangered;
+    /*display: flex;*/
+    /*justify-content: center;*/
+    /*align-items: center;*/
+    /*height: 55px;*/
+}
+
+.itemName {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.itemDescription {
+
+}
+
+.itemInfoBlock {
+    display: flex;
+    flex-direction: column;
+    /*gap: -50px;*/
+}

@@ -1,0 +1,71 @@
+.container {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    /*width: 250px;*/
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    gap: 10px;
+}
+
+.itemData {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.quantityRow {
+    border: 1px solid #ccc;
+    overflow: hidden;
+    height: 50px;
+    width: 200px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1vw;
+    background-color: white;
+}
+
+.plusButton {
+    padding: 3px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    /*border-radius: 8px;*/
+    cursor: pointer;
+    margin-right: 0;
+}
+
+.minusButton {
+    padding: 3px 15px;
+    background-color: orange;
+    color: white;
+    border: none;
+    /*border-radius: 8px;*/
+    cursor: pointer;
+    margin-right: 0;
+}
+
+.price {
+    align-self: center;
+}
+
+.quantity {
+    align-self: center;
+}
+
+.addToCartButton {
+    /*padding: 6px 20px;*/
+    width:200px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 0;
+}
