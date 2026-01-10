@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_HOST + "/api";
 
 
 export async function get_items() {
@@ -164,4 +164,40 @@ export async function apiFetch(url, options = {}) {
     }
 
     return res;
+}
+
+export async function fetchUser() {
+    const accessToken = localStorage.getItem('accessToken');
+    let user = null;
+    let actions = null;
+
+    if (accessToken) {
+        const res_user = await fetch(`${API_URL}/token/`, {
+            method: "GET",
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ${accessToken}`
+            }
+
+        });
+        if (!res_user.ok) {
+            return { user, actions };
+        }
+
+        user = await res_user.json();
+
+        const res_actions = await fetch(`${API_URL}/user/${user.id}/allowed_actions`, {
+            method: "GET",
+            headers: {
+                "Content-Type": "application/json",
+                "Authorization": `Bearer ${accessToken}`
+            }
+        });
+
+        if (res_actions.ok) {
+            const json = await res_actions.json();
+            actions = json.actions;
+        }
+    }
+    return { user, actions };
 }

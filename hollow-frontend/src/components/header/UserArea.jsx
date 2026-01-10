@@ -14,7 +14,6 @@ export default function UserArea(){
 
     const [showUserMenu, setShowUserMenu] = useState(false);
 
-    // const { cartItems } = useContext(CartContext);
 
     return (
         <div className={styles.headerAuthElement}>

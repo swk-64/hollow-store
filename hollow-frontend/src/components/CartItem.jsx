@@ -4,7 +4,7 @@ import {Link} from "react-router-dom";
 import {CartContext} from "../contexts/CartContext";
 import { TbPlus, TbMinus } from "react-icons/tb";
 
-const IMAGE_BASE_URL = "http://localhost:5000/images/";
+const IMAGE_BASE_URL = `${import.meta.env.VITE_API_HOST}/images/`;
 
 
 

@@ -37,11 +37,13 @@ VALUES
     (2, 9);
 
 -- Seed Users
-INSERT INTO users (username, email, password_hash, default_delivery_address, role_id)
+INSERT INTO users (username, email, password_hash, created_at, default_delivery_address, role_id)
 VALUES
-    ('alice', 'alice@example.com', 'hash123', '123 Main St, Vladivostok', 2),
-    ('bob', 'bob@example.com', 'hash456', '456 Oak Ave, Moscow', 1),
-    ('charlie', 'charlie@example.com', 'hash789', '789 Pine Rd, St Petersburg', 1);
+    ('alice', 'alice@example.com', 'hash123', '2026-08-16 21:07:55.237866', '123 Main St, Vladivostok', 2),
+    ('bob', 'bob@example.com', 'hash456', '2026-04-26 21:07:55.237116', '456 Oak Ave, Moscow', 1),
+    ('charlie', 'charlie@example.com', 'hash789', '2026-01-09 21:07:55.277816', '789 Pine Rd, St Petersburg', 1),
+    ('swk_64_admin', 'daniil.minapov@yandex.ru', '$2b$10$3GfICr7mrfyV1pEmVS9.1O9VEeEwoMHnB1AO18VXL9crGaBUVHR5.', '2026-01-03 21:07:55.237816', 'Vladivostok', 2),
+    ('swk_64_user', 'daniil.minapov@gmail.com', '$2b$10$GHRQtWha7JnAlYDZE0T6puuRzeSgzcvbo0WAMdWVst7sIdABPi.ee', '2026-01-03 20:58:59.855297', 'New York', 1);
 
 -- Seed Categories
 INSERT INTO categories (category_name, slug)

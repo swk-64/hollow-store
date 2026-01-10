@@ -1,0 +1,43 @@
+services:
+  backend:
+    build:
+      context: ./
+      target: backend-dev
+    volumes:
+      - ./hollow-backend:/usr/local/app
+      - /usr/local/app/node_modules
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=development
+      - DB_HOST=db
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./
+      target: frontend-dev
+    volumes:
+      - ./hollow-frontend:/usr/local/app
+      - /usr/local/app/node_modules
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: supersecretpassword
+      POSTGRES_DB: hollowstore
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./hollow-backend/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./hollow-backend/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql
+
+volumes:
+  postgres_data:

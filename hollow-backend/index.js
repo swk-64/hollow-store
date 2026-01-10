@@ -605,7 +605,7 @@ async function makeSlug(title){
 }
 
 if (process.env.NODE_ENV === "production") {
-    const frontendPath = path.join(__dirname, "../hollow-news-frontend/dist");
+    const frontendPath = path.join(__dirname, "../frontend/dist");
 
     app.use(express.static(frontendPath));
 
@@ -615,5 +615,5 @@ if (process.env.NODE_ENV === "production") {
 }
 
 app.listen(5000, () => {
-    console.log("Backend running on http://localhost:5000");
+    console.log("Backend running on " + process.env.DB_HOST);
 });
